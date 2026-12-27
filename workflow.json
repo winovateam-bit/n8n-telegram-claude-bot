@@ -113,6 +113,7 @@
     },
     {
       "parameters": {
+        "authentication": "serviceAccount",
         "operation": "append",
         "documentId": {
           "__rl": true,
@@ -193,15 +194,15 @@
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.7,
       "position": [
-        816,
-        0
+        832,
+        -16
       ],
       "id": "ab1b16d5-cb7e-46dc-bd38-034c1b6a3752",
       "name": "Append row in sheet",
       "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "RJJjmXp4yYBKUSmR",
-          "name": "Google Sheets account"
+        "googleApi": {
+          "id": "IvjDrKwG4ezEhwLZ",
+          "name": "Google Service Account account"
         }
       }
     }
@@ -254,7 +255,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "b0200ef3-475b-4295-9226-d2fdeceb197e",
+  "versionId": "12f2e2d8-d3c9-49e8-b69a-4afe40d7af78",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "b617e3592b77adf2557d76d5239af6acec54bbcc094008983fbf096b3dc8b8de"
